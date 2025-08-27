@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        .parisienne-font {
+            font-family: 'Parisienne', cursive;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <header class="bg-black sticky top-0 z-50 shadow-md">
+        <nav class="container mx-auto px-4 py-3 flex justify-between items-center flex-wrap">
+            <a href="#home" class="flex items-center space-x-2 text-2xl font-bold text-gray-100">
+                <img src="club.jpg" alt="Club Literise Logo" class="w-16 h-16 rounded-full">
+                <span class="parisienne-font text-3xl">Club Litereise</span>
+            </a>
+            <button id="menu-button" class="md:hidden text-gray-100 focus:outline-none">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+            <div id="nav-menu" class="hidden md:flex flex-col md:flex-row md:space-x-8 mt-4 md:mt-0 w-full md:w-auto items-center">
+                <a href="#about" class="block py-2 text-gray-300 hover:text-purple-400 transition duration-300">About</a>
+                <a href="#events" class="block py-2 text-gray-300 hover:text-purple-400 transition duration-300">Events</a>
+                <a href="#gallery" class="block py-2 text-gray-300 hover:text-purple-400 transition duration-300">Gallery</a>
+                <a href="#team" class="block py-2 text-gray-300 hover:text-purple-400 transition duration-300">Team</a>
+                <button id="join-us-button" class="mt-4 md:mt-0 px-6 py-2 bg-purple-600 text-white rounded-full hover:bg-purple-700 transition duration-300 shadow-lg">Join Us</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="relative bg-cover bg-center h-screen flex items-center justify-center text-center p-4" style="background-image: url('backg.JPG');">
+            <div class="absolute inset-0 bg-black opacity-60"></div>
+            <div class="relative z-10 text-white max-w-4xl mx-auto">
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight tracking-tight mb-4">
+                    Welcome to Our Club
+                </h1>
+                <p class="text-lg md:text-xl mb-8">
+                    Connecting, creating, and collaborating to make a difference in our community. Join our journey.
+                </p>
+                <a href="#about" class="px-8 py-3 text-lg font-medium text-purple-600 bg-white rounded-full hover:bg-gray-200 transition duration-300 shadow-xl inline-block">Learn More</a>
+            </div>
+        </section>
+
+        <section id="about" class="py-16 bg-gray-800">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-100 text-center mb-12">About Our Club</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6 text-gray-300 text-lg">
+                        <p>
+                        Club Litereise is a community of creative and curious minds who believe in the power of words, knowledge, and expression. Our mission is to promote literacy, enhance communication skills, and encourage a love for literature and learning among students.
+                        </p>
+                        <p>
+                            ✦ We organize book reading circles, storytelling events, debates, creative writing competitions, and interactive workshops.
+                        </p>
+                        <p>
+                            ✦ These activities not only sharpen academic skills but also help students to build confidence, leadership, and critical thinking abilities.
+                        </p>
+                        <p>
+                            ✦ Club Litereise strongly believes that literacy goes beyond textbooks—it is about understanding the world around us and expressing thoughts freely.
+                        </p>
+                        <p>
+                            ✦ Our members also take part in fun learning games, quizzes, and stage activities to make learning exciting and stress-free.
+                        </p>
+                        <p>✦ The club encourages students to share their stories, ideas, and experiences, creating a culture of collaboration and mutual growth.</p>
+                    </div>
+                    <div class="flex justify-center">
+                        <img src="book.png" alt="About Us Image" class="rounded-lg shadow-xl w-full max-w-md ring-4 ring-purple-400">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="events" class="py-16 bg-gray-100">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-12"> Events</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-shadow duration-300">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">AKHYANTARA (past Event)</h3>
+                        <p class="text-purple-600 font-medium mb-3">
+                            <i class="far fa-calendar-alt mr-2"></i> April 25, 2025
+                        </p>
+                        <p class="text-gray-600">
+                            AKHYANTARA, a celebration of creativity, expression, and the boundless world of literature.
+                        </p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-shadow duration-300">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Workshop: Public Speaking</h3>
+                        <p class="text-purple-600 font-medium mb-3">
+                            <i class="far fa-calendar-alt mr-2"></i> November 10, 2024
+                        </p>
+                        <p class="text-gray-600">
+                            Enhance your confidence and communication skills with this practical, hands-on workshop led by industry experts.
+                        </p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-shadow duration-300">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">TED-X (Upcoming event)</h3>
+                        <p class="text-purple-600 font-medium mb-3">
+                            <i class="far fa-calendar-alt mr-2"></i>
+                        </p>
+                        <p class="text-gray-600">
+                            Give back to the community by helping with a local park cleanup and tree-planting initiative. All hands on deck!
+                        </p>
+                    </div>
+
+                      <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-shadow duration-300">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Under 25 (Upcoming Event)</h3>
+                        <p class="text-purple-600 font-medium mb-3">
+                            <i class="far fa-calendar-alt mr-2"></i> November 10, 2024
+                        </p>
+                        <p class="text-gray-600">
+                            Enhance your confidence and communication skills with this practical, hands-on workshop led by industry experts.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-12">Gallery</h2>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <div class="rounded-xl overflow-hidden shadow-md group">
+                        <img src="DSC02302.JPG" alt="Gallery Photo 1" class="w-full h-48 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-md group">
+                        <img src="DSC02846.JPG" alt="Gallery Photo 2" class="w-full h-48 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-md group">
+                        <img src="DSC02854.JPG" alt="Gallery Photo 3" class="w-full h-48 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-md group">
+                        <img src="DSC02574.JPG" alt="Gallery Photo 4" class="w-full h-48 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-md group">
+                        <img src="DSC02634.JPG" alt="Gallery Photo 5" class="w-full h-48 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="rounded-xl overflow-hidden shadow-md group">
+                        <img src="DSC02498.JPG" alt="Gallery Photo 6" class="w-full h-48 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+
+                    <div class="rounded-xl overflow-hidden shadow-md group">
+                        <img src="DSC02469.JPG" alt="Gallery Photo 5" class="w-full h-48 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+
+                    <div class="rounded-xl overflow-hidden shadow-md group">
+                        <img src="DSC02624.JPG" alt="Gallery Photo 5" class="w-full h-48 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+
+                    <div class="rounded-xl overflow-hidden shadow-md group">
+                        <img src="DSC02340.JPG" alt="Gallery Photo 5" class="w-full h-48 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+
+                    <div class="rounded-xl overflow-hidden shadow-md group">
+                        <img src="DSC02899.JPG" alt="Gallery Photo 5" class="w-full h-48 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+
+                    <div class="rounded-xl overflow-hidden shadow-md group">
+                        <img src="DSC02808.JPG" alt="Gallery Photo 5" class="w-full h-48 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+
+                    <div class="rounded-xl overflow-hidden shadow-md group">
+                        <img src="DSC02509.JPG" alt="Gallery Photo 5" class="w-full h-48 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="team" class="py-16 bg-gray-100">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-12">Team</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center hover:shadow-2xl transition-shadow duration-300">
+                        <img src="presedent.jpg" alt="Team Member 1" class="w-32 h-32 rounded-full object-cover mb-4 ring-4 ring-purple-200">
+                        <h3 class="text-xl font-semibold text-gray-800">Abhinay Chary</h3>
+                        <p class="text-purple-600 font-medium mb-2">Club President</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center hover:shadow-2xl transition-shadow duration-300">
+                        <img src="vp.JPG" alt="Team Member 2" class="w-32 h-32 rounded-full object-cover mb-4 ring-4 ring-purple-200">
+                        <h3 class="text-xl font-semibold text-gray-800">Sathwik</h3>
+                        <p class="text-purple-600 font-medium mb-2">Vice-President</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center hover:shadow-2xl transition-shadow duration-300">
+                        <img src="coo.JPG" alt="Team Member 3" class="w-32 h-32 rounded-full object-cover mb-4 ring-4 ring-purple-200">
+                        <h3 class="text-xl font-semibold text-gray-800">Arnavi</h3>
+                        <p class="text-purple-600 font-medium mb-2">Co-Ordinator</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center hover:shadow-2xl transition-shadow duration-300">
+                        <img src="snigdha.JPG" alt="Team Member 4" class="w-32 h-32 rounded-full object-cover mb-4 ring-4 ring-purple-200">
+                        <h3 class="text-xl font-semibold text-gray-800">snigdha</h3>
+                        <p class="text-purple-600 font-medium mb-2">Event Manager</p>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center hover:shadow-2xl transition-shadow duration-300">
+                        <img src="snigdha.JPG" alt="Team Member 4" class="w-32 h-32 rounded-full object-cover mb-4 ring-4 ring-purple-200">
+                        <h3 class="text-xl font-semibold text-gray-800">snigdha</h3>
+                        <p class="text-purple-600 font-medium mb-2">Event Manager</p>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center hover:shadow-2xl transition-shadow duration-300">
+                        <img src="snigdha.JPG" alt="Team Member 4" class="w-32 h-32 rounded-full object-cover mb-4 ring-4 ring-purple-200">
+                        <h3 class="text-xl font-semibold text-gray-800">snigdha</h3>
+                        <p class="text-purple-600 font-medium mb-2">Event Manager</p>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center hover:shadow-2xl transition-shadow duration-300">
+                        <img src="snigdha.JPG" alt="Team Member 4" class="w-32 h-32 rounded-full object-cover mb-4 ring-4 ring-purple-200">
+                        <h3 class="text-xl font-semibold text-gray-800">snigdha</h3>
+                        <p class="text-purple-600 font-medium mb-2">Event Manager</p>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center hover:shadow-2xl transition-shadow duration-300">
+                        <img src="snigdha.JPG" alt="Team Member 4" class="w-32 h-32 rounded-full object-cover mb-4 ring-4 ring-purple-200">
+                        <h3 class="text-xl font-semibold text-gray-800">snigdha</h3>
+                        <p class="text-purple-600 font-medium mb-2">Event Manager</p>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center hover:shadow-2xl transition-shadow duration-300">
+                        <img src="snigdha.JPG" alt="Team Member 4" class="w-32 h-32 rounded-full object-cover mb-4 ring-4 ring-purple-200">
+                        <h3 class="text-xl font-semibold text-gray-800">snigdha</h3>
+                        <p class="text-purple-600 font-medium mb-2">Event Manager</p>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center hover:shadow-2xl transition-shadow duration-300">
+                        <img src="snigdha.JPG" alt="Team Member 4" class="w-32 h-32 rounded-full object-cover mb-4 ring-4 ring-purple-200">
+                        <h3 class="text-xl font-semibold text-gray-800">snigdha</h3>
+                        <p class="text-purple-600 font-medium mb-2">Event Manager</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="join-us-modal" class="hidden fixed inset-0 bg-gray-600 bg-opacity-50 overflow-y-auto h-full w-full z-50">
+        <div class="relative top-20 mx-auto p-5 border w-96 shadow-lg rounded-md bg-white">
+            <div class="flex justify-between items-center pb-3">
+                <h3 class="text-2xl font-bold text-gray-800">Join Our Club!</h3>
+                <button id="close-modal" class="text-gray-400 hover:text-gray-600 text-2xl">&times;</button>
+            </div>
+            <form id="join-form" action="submit_join.php" method="POST" class="space-y-4">
+                <div>
+                    <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+                    <input type="text" id="name" name="name" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-purple-500 focus:ring focus:ring-purple-200 focus:ring-opacity-50 p-2" required>
+                </div>
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                    <input type="email" id="email" name="email" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-purple-500 focus:ring focus:ring-purple-200 focus:ring-opacity-50 p-2" required>
+                </div>
+                <div>
+                    <label for="mobile" class="block text-sm font-medium text-gray-700">Mobile Number</label>
+                    <input type="tel" id="mobile" name="mobile" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-purple-500 focus:ring focus:ring-purple-200 focus:ring-opacity-50 p-2" required>
+                </div>
+                <div class="pt-4">
+                    <button type="submit" class="w-full px-4 py-2 bg-purple-600 text-white rounded-full hover:bg-purple-700 transition duration-300 shadow-lg">Submit</button>
+                </div>
+            </form>
+            <div id="success-message" class="hidden mt-4 text-center text-green-600 font-semibold">
+                Thank you for your interest! We'll be in touch soon.
+            </div>
+            <div id="error-message" class="hidden mt-4 text-center text-red-600 font-semibold">
+                There was an error submitting the form. Please try again.
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-gray-800 text-gray-300 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2025 The Club. All Rights Reserved.</p>
+            <div class="flex justify-center space-x-4 mt-4 text-xl">
+                <a href="#" class="hover:text-white transition duration-300"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="hover:text-white transition duration-300"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/club_litereise?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="hover:text-white transition duration-300"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuButton = document.getElementById('menu-button');
+            const navMenu = document.getElementById('nav-menu');
+            const joinUsButton = document.getElementById('join-us-button');
+            const joinUsModal = document.getElementById('join-us-modal');
+            const closeModalButton = document.getElementById('close-modal');
+            const joinForm = document.getElementById('join-form');
+            const successMessage = document.getElementById('success-message');
+            const errorMessage = document.getElementById('error-message');
+
+            menuButton.addEventListener('click', () => {
+                navMenu.classList.toggle('hidden');
+            });
+
+            const navLinks = navMenu.querySelectorAll('a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (!navMenu.classList.contains('hidden')) {
+                        navMenu.classList.add('hidden');
+                    }
+                });
+            });
+
+            joinUsButton.addEventListener('click', () => {
+                joinUsModal.classList.remove('hidden');
+            });
+
+            closeModalButton.addEventListener('click', () => {
+                joinUsModal.classList.add('hidden');
+            });
+
+            window.addEventListener('click', (event) => {
+                if (event.target === joinUsModal) {
+                    joinUsModal.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
